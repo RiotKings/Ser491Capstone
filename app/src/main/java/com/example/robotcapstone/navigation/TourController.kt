@@ -51,35 +51,51 @@ class TourController(
     var currentStop by mutableIntStateOf(0)
         private set
 
+    /** Stop indices in arrival order for this tour. */
+    var completedStops by mutableStateOf(emptyList<Int>())
+        private set
+
+    /** The robot API identifies destinations by stop index. */
+    val currentGoal: Int?
+        get() = if (state == TourState.READY) null else currentStop
+
+    private var driveId = 0L
+
     fun startTour() {
         if (state != TourState.READY) return
+        completedStops = emptyList()
         currentStop = 0
         state = TourState.ACTIVE
-        robot.driveToStop(currentStop, ::onArrived)
+        driveToCurrentStop()
     }
 
-    // REQ-3 + REQ-4
     fun pauseTour() {
         if (state != TourState.ACTIVE) return
-        robot.stopMotion()          // stop first, then change state
-        state = TourState.PAUSED   // currentStop is untouched, so progress is kept
+        state = TourState.PAUSED
+        robot.stopMotion()
     }
 
-    // REQ-5
     fun resumeTour() {
         if (state != TourState.PAUSED) return
         state = TourState.ACTIVE
-        robot.driveToStop(currentStop, ::onArrived)  // continue the same leg
+        driveToCurrentStop()
+    }
+
+    private fun driveToCurrentStop() {
+        val id = ++driveId
+        robot.driveToStop(currentStop) {
+            if (state == TourState.ACTIVE && id == driveId) onArrived()
+        }
     }
 
     private fun onArrived() {
-        if (state != TourState.ACTIVE) return  // ignore late arrivals while paused
+        completedStops = completedStops + currentStop
         if (currentStop < totalStops - 1) {
             currentStop++
-            robot.driveToStop(currentStop, ::onArrived)
+            driveToCurrentStop()
         } else {
+            state = TourState.READY  // Placeholder for REQ-23..26.
             robot.stopMotion()
-            state = TourState.READY  // placeholder; completion is REQ-23..26
         }
     }
 }
