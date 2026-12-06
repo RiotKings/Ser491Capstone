@@ -58,14 +58,14 @@ class TourController(
         robot.driveToStop(currentStop, ::onArrived)
     }
 
-
+    // REQ-3 + REQ-4
     fun pauseTour() {
         if (state != TourState.ACTIVE) return
         robot.stopMotion()          // stop first, then change state
         state = TourState.PAUSED   // currentStop is untouched, so progress is kept
     }
 
-
+    // REQ-5
     fun resumeTour() {
         if (state != TourState.PAUSED) return
         state = TourState.ACTIVE
