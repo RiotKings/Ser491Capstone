@@ -48,7 +48,6 @@ fun AppNavigation() {
                     }
                 },
                 onPauseTour = {
-                    // REQ-3 / REQ-4: stop the robot and keep progress
                     if (tour.state == TourState.ACTIVE) {
                         tour.pauseTour()
                         currentScreen = ScreenState.FACE_IDLE
