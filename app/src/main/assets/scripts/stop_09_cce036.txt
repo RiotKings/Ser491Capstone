@@ -1,0 +1,21 @@
+Welcome to the Performance Optimization Laboratory.
+
+This laboratory serves as a hub for Industrial Engineering education and provides students with opportunities to explore how people, processes, machines, and data can work together more efficiently and effectively.
+
+Industrial engineers focus on improving systems and processes. Whether the goal is increasing productivity, enhancing safety, reducing waste, improving quality, or optimizing workflow, industrial engineering combines analytical thinking, technology, and human-centered design to achieve better outcomes.
+
+One of the most exciting features of this laboratory is its collection of advanced robotic systems, which give students hands-on experience with technologies that are transforming modern manufacturing, logistics, healthcare, and service industries.
+
+Among these systems is the MiR autonomous mobile robot, commonly known as a MiR robot. This platform is designed to navigate independently through industrial environments while transporting materials and supplies. Students can explore how autonomous systems use sensors, mapping, and navigation technologies to move safely and efficiently through dynamic environments.
+
+The laboratory also includes an ABB YuMi collaborative robot, often referred to simply as YuMi. Unlike traditional industrial robots that typically operate inside safety cages, YuMi was designed to work alongside people. Students learn how collaborative robotics can support tasks that require precision, flexibility, and interaction between humans and machines.
+
+In addition, students have access to a collaborative robot, or cobot. Cobots are increasingly common in modern manufacturing and automation environments because they allow humans and robots to work together safely in shared workspaces. Students gain experience programming robotic motions, designing automated processes, and evaluating how automation can improve system performance.
+
+These technologies allow students to study important topics such as automation, robotics, human-machine interaction, process improvement, facility design, systems integration, and data-driven decision making.
+
+The laboratory supports both coursework and student projects. As students work with these systems, they learn not only how to operate advanced technology but also how to determine when automation is appropriate, how to measure performance, and how to optimize an entire process rather than focusing on a single machine.
+
+A key lesson of industrial engineering is that successful systems are not defined solely by technology. They require thoughtful integration of people, processes, information, and equipment. This laboratory helps students develop the skills needed to evaluate and improve complex systems in a wide variety of industries.
+
+As automation and intelligent systems continue to expand across manufacturing, healthcare, transportation, logistics, and many other sectors, experiences in this laboratory help prepare students to lead the design and optimization of the workplaces of the future.

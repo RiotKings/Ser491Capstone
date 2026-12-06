@@ -1,0 +1,21 @@
+Welcome to the Circuits and Controls Laboratory. 
+
+This laboratory supports coursework and projects that help Mechanical Engineering students understand how electrical, electronic, and control systems interact with mechanical systems. 
+
+One of the unique aspects of Quinnipiac's Mechanical Engineering program is that our circuits course is specifically designed around what mechanical engineers need to know. Rather than approaching circuits from the perspective of an electrical engineering curriculum, the course focuses on the concepts and applications most relevant to modern mechanical systems, including sensors, actuators, data acquisition, control systems, and embedded electronics. 
+
+Throughout the semester, students gain hands-on experience designing, building, and testing electrical circuits. They learn how to move from an initial concept to a functional system by analyzing circuit behavior, selecting components, constructing prototypes, and validating performance through testing. 
+
+As a culminating project, students complete a comprehensive circuit design experience. They design their own printed circuit board, or PCB, create the circuit layout, fabricate the board, assemble the components, and test the final product. This project gives students valuable experience with the complete engineering design process and introduces technologies commonly used in industry. 
+
+This laboratory is also home to our Mechatronics course, a popular elective that combines mechanical engineering, electronics, controls, and programming. 
+
+In mechatronics, students design and build systems that integrate mechanical and electrical components to perform intelligent tasks. Projects vary from year to year, but examples have included automated solar tracking systems that follow the movement of the sun to maximize energy collection and robotic systems controlled through wearable glove-based interfaces. 
+
+These projects challenge students to apply knowledge from multiple engineering disciplines simultaneously. They must design mechanical structures, select sensors and actuators, develop control algorithms, build electronic circuits, and integrate everything into a functioning system. 
+
+As students work through these challenges, they learn important skills in teamwork, troubleshooting, system integration, and iterative design. Rarely does a complex system work perfectly on the first attempt, and students gain valuable experience diagnosing problems, refining designs, and improving performance through repeated testing. 
+
+The Circuits and Controls Laboratory reflects the growing convergence of mechanical, electrical, and software technologies in modern engineering. Whether developing autonomous vehicles, robots, medical devices, manufacturing equipment, or renewable energy systems, today's engineers must understand how these systems work together. 
+
+By providing students with opportunities to design, build, test, and improve real systems, this laboratory helps prepare them for the multidisciplinary challenges they will encounter throughout their engineering careers. 

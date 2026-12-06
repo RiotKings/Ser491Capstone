@@ -1,0 +1,20 @@
+Welcome to the Environmental Engineering Laboratory.
+
+This laboratory provides Civil Engineering students with opportunities to study and analyze the systems that protect public health and the environment.
+
+Environmental engineers play a critical role in addressing some of society's most important challenges, including providing clean drinking water, treating wastewater, managing pollution, protecting natural resources, and developing sustainable solutions for future generations.
+
+In this laboratory, students gain hands-on experience conducting many of the same types of tests and analyses performed by environmental engineers in industry, consulting firms, and government agencies. Through laboratory investigations, they learn how to evaluate water quality, analyze environmental systems, collect data, and interpret results to make informed engineering decisions.
+
+Students use modern instrumentation and testing equipment to understand the physical, chemical, and biological processes that influence environmental quality. By working directly with samples, measurements, and data, they develop a deeper understanding of how engineered systems are used to safeguard human health and protect ecosystems.
+
+A key aspect of environmental engineering is understanding how scientific principles are applied to solve practical problems. In this laboratory, students move beyond theory and gain experience with the testing, analysis, and problem-solving methods used by practicing engineers.
+
+Many of the experiments performed here are directly connected to real-world environmental challenges. Students investigate topics such as water treatment processes, water quality monitoring, contaminant removal, and environmental sustainability. These experiences help students understand both the technical and societal impacts of engineering decisions.
+
+The laboratory also emphasizes data analysis, critical thinking, and evidence-based decision making. Students learn how to collect reliable measurements, evaluate uncertainty, identify trends, and communicate technical findings, skills that are essential in professional engineering practice.
+
+As environmental challenges become increasingly complex, engineers must be prepared to develop innovative and sustainable solutions. This laboratory provides students with the technical foundation and practical experience needed to contribute to those efforts.
+
+The Environmental Engineering Laboratory reflects Quinnipiac's commitment to experiential learning, providing students with opportunities to apply classroom knowledge, work with professional equipment, and better understand the engineering systems that help maintain a safe and sustainable world.
+

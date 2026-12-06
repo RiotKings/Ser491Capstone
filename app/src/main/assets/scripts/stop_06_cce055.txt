@@ -1,0 +1,17 @@
+Welcome to the Fluid Mechanics Laboratory. 
+
+This laboratory is where students explore how liquids and gases behave in real-world engineering systems and connect the theories they learn in the classroom with hands-on experimentation. 
+
+One feature that distinguishes Quinnipiac's Mechanical Engineering program is that laboratory experiences are integrated directly into the three-credit Fluid Mechanics course. Rather than taking a separate one-credit lab course, students perform experiments throughout the semester as they learn key concepts in class. 
+
+This integrated approach allows students to immediately apply what they are learning. As new topics are introduced in the classroom, students come into this laboratory to observe, measure, and analyze those same phenomena in physical systems. 
+
+For example, students conduct experiments involving pipe flow and friction losses. They measure pressure changes within piping systems and compare their experimental data to the theoretical models and equations used by engineers. 
+
+Students also use the laboratory wind tunnel to investigate aerodynamic principles such as drag. Through testing and data collection, they gain a deeper understanding of how fluids interact with objects and how engineers evaluate aerodynamic performance. 
+
+In addition to fluid mechanics concepts, students develop important engineering skills. They learn how to use instrumentation, collect and analyze data, evaluate experimental uncertainty, and communicate technical findings. These are essential skills used by engineers in research, product development, testing, and manufacturing environments. 
+
+By integrating experimentation directly into the course, students experience engineering as both a science and a practice. They learn not only how to solve equations, but also how to validate models, interpret data, and understand the behavior of real physical systems. 
+
+This laboratory reflects Quinnipiac's commitment to experiential learning by providing students with opportunities to engage directly with the concepts they study and develop the practical skills needed for success as engineers. 

@@ -1,0 +1,19 @@
+Welcome to the Structures Laboratory.
+
+This laboratory supports hands-on learning in Civil Engineering and provides students with opportunities to explore how structures behave under real-world loading conditions.
+
+The primary focus of this space is the study, design, and testing of concrete structures and materials. Throughout their coursework, Civil Engineering students use this laboratory to investigate the properties of construction materials and to better understand how structural systems respond to forces such as tension, compression, bending, and shear.
+
+In this lab, students move beyond theoretical calculations and observe structural behavior firsthand. They conduct experiments on concrete materials, test structural components, collect data, and compare experimental results to the design methods and engineering models they learn in the classroom.
+
+By seeing structures fail in a controlled environment, students gain a deeper understanding of safety factors, material behavior, and the importance of sound engineering design. These experiences help connect engineering theory to professional practice and reinforce the critical role engineers play in protecting public safety.
+
+The laboratory is also home to Quinnipiac's Steel Bridge Competition Team.
+
+As part of this national collegiate engineering competition, students design, fabricate, and assemble a scale steel bridge that is evaluated on criteria such as structural efficiency, weight, construction speed, and overall performance. The competition challenges students to apply principles from structural analysis, steel design, construction engineering, project management, and teamwork.
+
+Students spend months designing and refining their bridge systems, often testing components and assembly techniques in this very space before competing against teams from other universities.
+
+Participation in the Steel Bridge program provides valuable experience that extends beyond the classroom. Students learn how to work within design constraints, manage complex projects, communicate effectively within teams, and balance performance, constructability, and cost considerations, all skills that are essential for practicing engineers.
+
+The Structures Laboratory reflects Quinnipiac's commitment to experiential learning. Whether testing concrete specimens, analyzing structural behavior, or preparing a bridge for competition, students gain practical experience that strengthens their understanding of engineering principles and prepares them for professional practice.

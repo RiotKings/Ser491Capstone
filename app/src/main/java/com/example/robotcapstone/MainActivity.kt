@@ -39,6 +39,12 @@ class MainActivity : ComponentActivity() {
 @androidx.compose.runtime.Composable
 fun MainScreenPreview() {
     RobotCapstoneTheme {
-        MainScreen()
+        MainScreen(
+            stopNames = listOf(
+                "School of Computing & Engineering",
+                "Collaborative Classroom (CCE-030)",
+                "Makerspace (CCE-043)"
+            )
+        )
     }
 }

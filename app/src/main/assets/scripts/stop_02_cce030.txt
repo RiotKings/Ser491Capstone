@@ -1,0 +1,11 @@
+Welcome to the Collaborative Classroom.
+
+This classroom was intentionally designed to support the way students learn in modern computing disciplines, where collaboration, problem-solving, and teamwork are just as important as technical knowledge.
+
+CCE-030 is used extensively for courses in Artificial Intelligence, Computer Science, and Software Engineering. Rather than focusing solely on traditional lectures, the room is designed to promote active learning and team-based engagement.
+
+The layout encourages students to work together on coding challenges, software design activities, project planning, algorithm development, and problem-solving exercises. Faculty can easily transition between brief instructional segments and collaborative student work, creating a more interactive learning experience.
+
+This mirrors the reality of today's technology industry. Software, AI systems, and computing solutions are rarely developed by individuals working alone. Instead, they are created by teams that collaborate, communicate, iterate, and build upon each other's ideas. This classroom helps students develop those professional skills while they build technical expertise.
+
+You may also notice the binary code displayed on the back wall of the room.

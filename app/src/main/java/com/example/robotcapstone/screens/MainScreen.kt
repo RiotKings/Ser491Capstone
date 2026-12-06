@@ -4,7 +4,9 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -21,17 +23,12 @@ private val gold = Color(0xFFFFB900)
 private val lightText = Color(0xFFE6EDF5)
 private val red = Color(0xFFD00000)
 
-// Placeholder information
-private val tourStops = listOf(
-    "Main Entrance",
-    "Computer Science Labs",
-    "Engineering Labs",
-    "Student Project Area",
-    "Exit"
-)
+// Rough estimate per stop (drive + script). Adjust after timing a real tour.
+private const val minutesPerStop = 2
 
 @Composable
 fun MainScreen(
+    stopNames: List<String>,
     status: String = "Ready",
     currentStopIndex: Int? = null,
     onStartTour: () -> Unit = {},
@@ -104,7 +101,11 @@ fun MainScreen(
 
                     Text("Status: $status", color = lightText, fontSize = 17.sp)
                     Text("Battery: 100%", color = lightText, fontSize = 17.sp)
-                    Text("Location: Main Entrance", color = lightText, fontSize = 17.sp)
+                    Text(
+                        "Location: ${currentStopIndex?.let { stopNames.getOrNull(it) } ?: "Main Entrance"}",
+                        color = lightText,
+                        fontSize = 17.sp
+                    )
                 }
 
                 // Tour Information
@@ -121,6 +122,7 @@ fun MainScreen(
                             gold,
                             RoundedCornerShape(8.dp)
                         )
+                        .verticalScroll(rememberScrollState())
                         .padding(16.dp)
                 ) {
                     Text(
@@ -132,10 +134,14 @@ fun MainScreen(
 
                     Spacer(Modifier.height(12.dp))
 
-                    Text("Estimated Time: 15 Minutes", color = lightText, fontSize = 17.sp)
-                    Text("Number of Stops: ${tourStops.size}", color = lightText, fontSize = 17.sp)
                     Text(
-                        "Current Stop: ${currentStopIndex?.let { tourStops.getOrNull(it) } ?: "None"}",
+                        "Estimated Time: ${stopNames.size * minutesPerStop} Minutes",
+                        color = lightText,
+                        fontSize = 17.sp
+                    )
+                    Text("Number of Stops: ${stopNames.size}", color = lightText, fontSize = 17.sp)
+                    Text(
+                        "Current Stop: ${currentStopIndex?.let { stopNames.getOrNull(it) } ?: "None"}",
                         color = lightText,
                         fontSize = 17.sp
                     )
@@ -156,6 +162,7 @@ fun MainScreen(
                         gold,
                         RoundedCornerShape(8.dp)
                     )
+                    .verticalScroll(rememberScrollState())
                     .padding(16.dp)
             ) {
                 Text(
@@ -167,11 +174,13 @@ fun MainScreen(
 
                 Spacer(Modifier.height(12.dp))
 
-                tourStops.forEachIndexed { index, location ->
+                stopNames.forEachIndexed { index, location ->
+                    val isCurrent = index == currentStopIndex
                     Text(
                         text = "${index + 1}. $location",
-                        color = lightText,
+                        color = if (isCurrent) gold else lightText,
                         fontSize = 18.sp,
+                        fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
                         modifier = Modifier.padding(vertical = 8.dp)
                     )
                 }

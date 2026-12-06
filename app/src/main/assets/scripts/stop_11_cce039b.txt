@@ -1,0 +1,19 @@
+Welcome to the Geotechnical Engineering Laboratory.
+
+This laboratory is where Civil Engineering students explore one of the most important materials in engineering: the ground beneath our feet.
+
+Every structure, roadway, bridge, retaining wall, and building ultimately relies on the soil and rock that support it. Before engineers can design safely and effectively, they must understand the properties of the earth materials at a site. The Geotechnical Engineering Laboratory helps students develop that understanding through hands-on testing and analysis.
+
+In this space, students investigate the physical and engineering properties of soils. They perform tests to determine characteristics such as grain size distribution, moisture content, density, compaction behavior, permeability, and shear strength. These properties play a critical role in determining how soil will respond to loads and environmental conditions.
+
+Through laboratory experiments, students learn how engineers evaluate whether soil is suitable for supporting foundations, roads, embankments, and other infrastructure. They also explore how soil behavior influences settlement, slope stability, drainage, and earth-retaining structures.
+
+One of the major themes in geotechnical engineering is that the ground is a naturally occurring material that can vary significantly from one location to another. As a result, careful testing and analysis are essential before construction begins. The laboratory provides students with opportunities to collect data, interpret results, and make engineering decisions based on real-world conditions.
+
+The equipment in this lab allows students to perform many of the same tests used by consulting engineers, construction firms, and geotechnical laboratories throughout the industry. By working with these tools, students gain practical experience with professional testing methods and develop an appreciation for the importance of accurate measurements and quality control.
+
+In addition to supporting coursework, the laboratory helps students understand how geotechnical engineers contribute to the success of civil engineering projects. Whether designing building foundations, evaluating transportation infrastructure, assessing site conditions, or investigating environmental challenges, geotechnical engineers provide critical information that affects the safety, cost, and performance of engineering systems.
+
+The Geotechnical Engineering Laboratory reflects Quinnipiac's commitment to experiential learning by allowing students to move beyond textbook examples and engage directly with the materials and testing techniques used in professional practice.
+
+By combining laboratory investigation, engineering analysis, and real-world problem solving, students develop the knowledge and skills needed to design infrastructure that is built on a solid foundation.
